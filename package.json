@@ -1,0 +1,16 @@
+{
+  "name": "c17-explorer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Interactive 3D study of the C-17A Globemaster III",
+  "scripts": {
+    "build": "esbuild src/viewer.js --bundle --minify --legal-comments=inline --target=es2021 --outfile=docs/assets/viewer.js",
+    "start": "npm run build && python3 -m http.server 8080 --bind 127.0.0.1 --directory docs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
